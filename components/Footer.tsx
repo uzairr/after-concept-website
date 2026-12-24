@@ -40,11 +40,11 @@ export default function Footer() {
             <div className="flex flex-col min-w-[140px]">
               <h4 className="text-[15px] font-bold text-white mb-5">Our Capabilities</h4>
               <ul className="space-y-3">
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Stack Modernization</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">New Product Development</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Managed Services</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">AI Gateways</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Enterprise AI</Link></li>
+                <li><Link href="/what-we-do/core-capabilities#stack-modernization" className="text-sm text-gray-300 hover:text-white transition-colors">Stack Modernization</Link></li>
+                <li><Link href="/what-we-do/core-capabilities#new-product-development" className="text-sm text-gray-300 hover:text-white transition-colors">New Product Development</Link></li>
+                <li><Link href="/what-we-do/core-capabilities#managed-services" className="text-sm text-gray-300 hover:text-white transition-colors">Managed Services</Link></li>
+                <li><Link href="/what-we-do/core-capabilities#ai-gateways" className="text-sm text-gray-300 hover:text-white transition-colors">AI Gateways</Link></li>
+                <li><Link href="/what-we-do/core-capabilities#enterprise-ai" className="text-sm text-gray-300 hover:text-white transition-colors">Enterprise AI</Link></li>
               </ul>
             </div>
 
@@ -52,12 +52,12 @@ export default function Footer() {
             <div className="flex flex-col min-w-[120px]">
               <h4 className="text-[15px] font-bold text-white mb-5">Partners</h4>
               <ul className="space-y-3">
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Open Edx</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Totara</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Databricks</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Odoo</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Salesforce</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Oracle</Link></li>
+                <li><Link href="/about/partners#open-edx" className="text-sm text-gray-300 hover:text-white transition-colors">Open Edx</Link></li>
+                <li><Link href="/about/partners#totara" className="text-sm text-gray-300 hover:text-white transition-colors">Totara</Link></li>
+                <li><Link href="/about/partners#databricks" className="text-sm text-gray-300 hover:text-white transition-colors">Databricks</Link></li>
+                <li><Link href="/about/partners#odoo" className="text-sm text-gray-300 hover:text-white transition-colors">Odoo</Link></li>
+                <li><Link href="/about/partners#salesforce" className="text-sm text-gray-300 hover:text-white transition-colors">Salesforce</Link></li>
+                <li><Link href="/about/partners#oracle" className="text-sm text-gray-300 hover:text-white transition-colors">Oracle</Link></li>
               </ul>
             </div>
 
@@ -65,14 +65,13 @@ export default function Footer() {
             <div className="flex flex-col min-w-[120px]">
               <h4 className="text-[15px] font-bold text-white mb-5">Useful Links</h4>
               <ul className="space-y-3">
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">About</Link></li>
-                <li><Link href="#contact" className="text-sm text-gray-300 hover:text-white transition-colors">Contact us</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Culture</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Success Stories</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Insights</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Sitemap</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Open Positions</Link></li>
-                <li><Link href="#" className="text-sm text-gray-300 hover:text-white transition-colors">Media Inquiry</Link></li>
+                <li><Link href="/about" className="text-sm text-gray-300 hover:text-white transition-colors">About</Link></li>
+                <li><Link href="/contact" className="text-sm text-gray-300 hover:text-white transition-colors">Contact us</Link></li>
+                <li><Link href="/how-we-work" className="text-sm text-gray-300 hover:text-white transition-colors">How We Work</Link></li>
+                <li><Link href="/success-stories" className="text-sm text-gray-300 hover:text-white transition-colors">Success Stories</Link></li>
+                <li><Link href="/insights" className="text-sm text-gray-300 hover:text-white transition-colors">Insights</Link></li>
+                <li><Link href="/sitemap" className="text-sm text-gray-300 hover:text-white transition-colors">Sitemap</Link></li>
+                <li><Link href="/contact" className="text-sm text-gray-300 hover:text-white transition-colors">Media Inquiry</Link></li>
               </ul>
             </div>
 

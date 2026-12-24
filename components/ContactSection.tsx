@@ -29,7 +29,7 @@ export default function ContactSection() {
   ];
 
   return (
-    <section className="w-full bg-[#f4f7f9] py-10 lg:py-12 border-t border-gray-200 flex flex-col font-sans">
+    <section id="contact" className="w-full bg-[#f4f7f9] py-10 lg:py-12 border-t border-gray-200 flex flex-col font-sans scroll-mt-20">
       <div className="w-full max-w-[1360px] mx-auto px-6 sm:px-8 lg:px-12 flex flex-col lg:flex-row gap-8 lg:gap-12 items-center justify-between">
         
         {/* Left Column */}
