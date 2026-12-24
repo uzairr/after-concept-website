@@ -117,14 +117,10 @@ const navData: NavCategory[] = [
     href: '/about',
     description: 'What After Concept is All About',
     submenus: [
-      { title: 'Leadership', description: 'Guiding After Concept forward', href: '/about/leadership', icon: <IconUser /> },
-      { title: 'Awards & Certificates', description: 'Recognized for quality & excellence', href: '/about/awards-certificates', icon: <IconAward /> },
       { title: 'Open Source Tech Expertise', description: 'Powered by Open Source through and through', href: '/about/open-source', icon: <IconCode />, isExternal: true },
       { title: 'Platform Expertise', description: 'Expertise that spans your stack', href: '/about/platform-expertise', icon: <IconCloud /> },
       { title: 'Partners', description: 'Trusted partners across proven platforms', href: '/about/partners', icon: <IconCheck /> },
-      { title: 'Venture Studio', description: 'We build for ourselves', href: '/about/venture-studio', icon: <IconGeneric />, isExternal: true },
-      { title: 'Testimonials', description: 'In the words of those we build with', href: '/about/testimonials', icon: <IconHeart /> },
-      { title: 'Careers', description: 'Explore open roles & life at After Concept', href: '/about/careers', icon: <IconBriefcase />, isExternal: true }
+      { title: 'Testimonials', description: 'In the words of those we build with', href: '/about/testimonials', icon: <IconHeart /> }
     ]
   },
   {
@@ -186,12 +182,6 @@ const navData: NavCategory[] = [
         description: 'Concise insights for decision makers',
         href: '/insights/executive-briefs',
         icon: <IconBookmark />
-      },
-      {
-        title: 'Blogs',
-        description: 'Perspectives from our engineering teams',
-        href: '/insights/blogs',
-        icon: <IconMenuLines />
       }
     ]
   }
@@ -358,7 +348,6 @@ export default function Header() {
                 href="/contact" 
                 className="hidden sm:inline-flex items-center justify-center gap-1.5 px-4 md:px-5 py-2 md:py-2.5 text-[14px] font-medium rounded-lg header-contact-btn"
                 style={{
-                  display: 'inline-flex',
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '6px',
