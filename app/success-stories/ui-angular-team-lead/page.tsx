@@ -502,7 +502,7 @@ export default function UiAngularTeamLeadCaseStudy() {
                         gap: "8px",
                         width: "100%",
                         padding: "12px 16px",
-                        background: "#0066FF",
+                        background: "#0a76db",
                         color: "#ffffff",
                         borderRadius: "8px",
                         fontWeight: 600,

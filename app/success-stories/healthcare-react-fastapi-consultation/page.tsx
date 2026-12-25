@@ -44,7 +44,7 @@ export default function HealthcareReactFastApiCaseStudy() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-slate-900 font-sans antialiased selection:bg-[#0066FF] selection:text-white">
+    <div className="min-h-screen bg-white text-slate-900 font-sans antialiased selection:bg-[#0a76db] selection:text-white">
       {/* Global Header */}
       <Header />
 
@@ -83,14 +83,14 @@ export default function HealthcareReactFastApiCaseStudy() {
               
               {/* Badge */}
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#E0F2FE]/15 border border-[#38BDF8]/40 text-[#7DD3FC] text-xs font-semibold uppercase tracking-wider mb-6 w-fit backdrop-blur-md shadow-xs">
-                <span className="w-2 h-2 rounded-full bg-[#0066FF] animate-pulse" />
+                <span className="w-2 h-2 rounded-full bg-[#0a76db] animate-pulse" />
                 CASE STUDY · 10
               </div>
 
               {/* Main Heading */}
               <h1 className="text-3xl sm:text-4xl lg:text-[45px] font-extrabold text-white tracking-normal leading-[1.28] sm:leading-[1.26] lg:leading-[1.24] mb-8 drop-shadow-sm">
                 Healthcare React &amp; FastAPI{" "}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7DD3FC] via-[#38BDF8] to-[#0066FF]">
+                <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#7DD3FC] via-[#38BDF8] to-[#0a76db]">
                   Consultation
                 </span>
               </h1>
@@ -164,14 +164,14 @@ export default function HealthcareReactFastApiCaseStudy() {
                   <div className="md:col-span-5 bg-white border border-[#D0DEE5] rounded-2xl p-6 shadow-sm flex flex-col space-y-6">
                     {/* Logo Header */}
                     <div className="pb-4 border-b border-[#E6EEF2] flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-xl bg-[#0066FF] flex items-center justify-center text-white font-bold text-lg shadow-sm">
+                      <div className="w-10 h-10 rounded-xl bg-[#0a76db] flex items-center justify-center text-white font-bold text-lg shadow-sm">
                         <svg className="w-6 h-6 text-white" viewBox="0 0 24 24" fill="currentColor">
                           <path d="M19 10.5V8.8h-4.4V4.4h-5.2v4.4H5v5.2h4.4v4.4h5.2V14h4.4v-3.5z" />
                         </svg>
                       </div>
                       <div>
                         <div className="font-bold text-slate-900 text-base leading-tight">Healthcare System</div>
-                        <div className="text-xs text-[#0066FF] font-semibold">React &amp; FastAPI Consultation</div>
+                        <div className="text-xs text-[#0a76db] font-semibold">React &amp; FastAPI Consultation</div>
                       </div>
                     </div>
 
@@ -218,7 +218,7 @@ export default function HealthcareReactFastApiCaseStudy() {
                         ].map((tech) => (
                           <span
                             key={tech}
-                            className="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-[#E0F2FE] text-[#0066FF] border border-[#0066FF]/20 transition-colors shadow-2xs"
+                            className="px-2.5 py-1 rounded-md text-[11px] font-semibold bg-[#E0F2FE] text-[#0a76db] border border-[#0a76db]/20 transition-colors shadow-2xs"
                           >
                             {tech}
                           </span>
@@ -259,7 +259,7 @@ export default function HealthcareReactFastApiCaseStudy() {
               <div id="challenges" className="scroll-mt-28 flex flex-col space-y-6">
                 <div>
                   <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-4">
-                    The <span className="text-[#0066FF]">Challenges</span>
+                    The <span className="text-[#0a76db]">Challenges</span>
                   </h2>
                   <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                     Healthcare systems face unique architectural, performance, and security challenges that require rigorous evaluation and specialized guidance:
@@ -284,14 +284,14 @@ export default function HealthcareReactFastApiCaseStudy() {
               <div id="approach" className="scroll-mt-28 flex flex-col space-y-8">
                 <div>
                   <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-4">
-                    The <span className="text-[#0066FF]">Approach</span>
+                    The <span className="text-[#0a76db]">Approach</span>
                   </h2>
                 </div>
 
                 {/* Numbered Section 1 */}
                 <div className="flex flex-col space-y-2 p-6 rounded-2xl bg-slate-50 border border-slate-200">
                   <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-                    1. <span className="text-[#0066FF]">System Architecture Design</span>
+                    1. <span className="text-[#0a76db]">System Architecture Design</span>
                   </h3>
                   <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                     Evaluating and designing a scalable architecture for both React front end and FastAPI back end.
@@ -301,7 +301,7 @@ export default function HealthcareReactFastApiCaseStudy() {
                 {/* Numbered Section 2 */}
                 <div className="flex flex-col space-y-2 p-6 rounded-2xl bg-slate-50 border border-slate-200">
                   <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-                    2. <span className="text-[#0066FF]">Comprehensive Code Review</span>
+                    2. <span className="text-[#0a76db]">Comprehensive Code Review</span>
                   </h3>
                   <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                     Reviewed code quality, development standards, maintainability, potential technical risks, long-term scalability concerns.
@@ -311,7 +311,7 @@ export default function HealthcareReactFastApiCaseStudy() {
                 {/* Numbered Section 3 */}
                 <div className="flex flex-col space-y-2 p-6 rounded-2xl bg-slate-50 border border-slate-200">
                   <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-                    3. <span className="text-[#0066FF]">Security &amp; Privacy Consultation</span>
+                    3. <span className="text-[#0a76db]">Security &amp; Privacy Consultation</span>
                   </h3>
                   <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                     Patient data privacy, secure data handling practices, risk reduction strategies, protected access to healthcare records.
@@ -321,7 +321,7 @@ export default function HealthcareReactFastApiCaseStudy() {
                 {/* Numbered Section 4 */}
                 <div className="flex flex-col space-y-2 p-6 rounded-2xl bg-slate-50 border border-slate-200">
                   <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-                    4. <span className="text-[#0066FF]">API Reliability Assessment</span>
+                    4. <span className="text-[#0a76db]">API Reliability Assessment</span>
                   </h3>
                   <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                     Predictable and validated FastAPI endpoints to ensure application stability.
@@ -331,7 +331,7 @@ export default function HealthcareReactFastApiCaseStudy() {
                 {/* Numbered Section 5 */}
                 <div className="flex flex-col space-y-2 p-6 rounded-2xl bg-slate-50 border border-slate-200">
                   <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
-                    5. <span className="text-[#0066FF]">Safe Deployment Strategy</span>
+                    5. <span className="text-[#0a76db]">Safe Deployment Strategy</span>
                   </h3>
                   <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
                     Repeatable and low-risk deployment process for reliable production updates.
@@ -345,7 +345,7 @@ export default function HealthcareReactFastApiCaseStudy() {
               <div id="outcome" className="scroll-mt-28 flex flex-col space-y-6">
                 <div>
                   <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-4">
-                    The <span className="text-[#0066FF]">Outcomes</span>
+                    The <span className="text-[#0a76db]">Outcomes</span>
                   </h2>
                 </div>
 
@@ -363,9 +363,9 @@ export default function HealthcareReactFastApiCaseStudy() {
 
                 {/* Stat Cards Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6">
-                  <div className="bg-white border border-[#D0DEE5] rounded-2xl p-7 shadow-xs relative overflow-hidden flex flex-col justify-between hover:border-[#0066FF]/60 hover:shadow-md transition-all">
+                  <div className="bg-white border border-[#D0DEE5] rounded-2xl p-7 shadow-xs relative overflow-hidden flex flex-col justify-between hover:border-[#0a76db]/60 hover:shadow-md transition-all">
                     <div>
-                      <div className="text-3xl sm:text-4xl font-extrabold text-[#0066FF] tracking-tight">
+                      <div className="text-3xl sm:text-4xl font-extrabold text-[#0a76db] tracking-tight">
                         Single
                       </div>
                       <div className="text-xs sm:text-sm text-slate-500 font-medium mt-2 leading-snug">
@@ -374,9 +374,9 @@ export default function HealthcareReactFastApiCaseStudy() {
                     </div>
                   </div>
 
-                  <div className="bg-white border border-[#D0DEE5] rounded-2xl p-7 shadow-xs relative overflow-hidden flex flex-col justify-between hover:border-[#0066FF]/60 hover:shadow-md transition-all">
+                  <div className="bg-white border border-[#D0DEE5] rounded-2xl p-7 shadow-xs relative overflow-hidden flex flex-col justify-between hover:border-[#0a76db]/60 hover:shadow-md transition-all">
                     <div>
-                      <div className="text-3xl sm:text-4xl font-extrabold text-[#0066FF] tracking-tight">
+                      <div className="text-3xl sm:text-4xl font-extrabold text-[#0a76db] tracking-tight">
                         100%
                       </div>
                       <div className="text-xs sm:text-sm text-slate-500 font-medium mt-2 leading-snug">
@@ -385,9 +385,9 @@ export default function HealthcareReactFastApiCaseStudy() {
                     </div>
                   </div>
 
-                  <div className="bg-white border border-[#D0DEE5] rounded-2xl p-7 shadow-xs relative overflow-hidden flex flex-col justify-between hover:border-[#0066FF]/60 hover:shadow-md transition-all">
+                  <div className="bg-white border border-[#D0DEE5] rounded-2xl p-7 shadow-xs relative overflow-hidden flex flex-col justify-between hover:border-[#0a76db]/60 hover:shadow-md transition-all">
                     <div>
-                      <div className="text-3xl sm:text-4xl font-extrabold text-[#0066FF] tracking-tight">
+                      <div className="text-3xl sm:text-4xl font-extrabold text-[#0a76db] tracking-tight">
                         Zero
                       </div>
                       <div className="text-xs sm:text-sm text-slate-500 font-medium mt-2 leading-snug">
@@ -403,7 +403,7 @@ export default function HealthcareReactFastApiCaseStudy() {
                   ----------------------------------------------------------------- */}
               <div id="technology" className="scroll-mt-28 flex flex-col space-y-6">
                 <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
-                  Technology <span className="text-[#0066FF]">Used</span>
+                  Technology <span className="text-[#0a76db]">Used</span>
                 </h2>
 
                 <div className="tech-pills grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -443,10 +443,10 @@ export default function HealthcareReactFastApiCaseStudy() {
                   ].map((tech) => (
                     <div
                       key={tech.name}
-                      className="p-5 rounded-2xl bg-white border border-[#D0DEE5] hover:border-[#0066FF]/50 shadow-xs transition-all flex flex-col justify-between"
+                      className="p-5 rounded-2xl bg-white border border-[#D0DEE5] hover:border-[#0a76db]/50 shadow-xs transition-all flex flex-col justify-between"
                     >
                       <h3 className="font-bold text-base text-slate-900 mb-2 flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-[#0066FF]" />
+                        <span className="w-2 h-2 rounded-full bg-[#0a76db]" />
                         {tech.name}
                       </h3>
                       <p className="text-sm text-slate-600 leading-relaxed">{tech.desc}</p>
@@ -476,15 +476,15 @@ export default function HealthcareReactFastApiCaseStudy() {
                         onClick={() => scrollTo(item.id)}
                         className={`text-left text-[15px] py-3.5 border-b border-slate-200 transition-colors flex items-center justify-between group ${
                           isActive
-                            ? "text-[#0066FF] font-semibold"
+                            ? "text-[#0a76db] font-semibold"
                             : "text-[#334155] hover:text-[#0F172A] font-normal"
                         }`}
                       >
-                        <span className="transition-colors group-hover:text-[#0066FF]">
+                        <span className="transition-colors group-hover:text-[#0a76db]">
                           {item.label}
                         </span>
                         {isActive && (
-                          <span className="w-1.5 h-1.5 rounded-full bg-[#0066FF]" />
+                          <span className="w-1.5 h-1.5 rounded-full bg-[#0a76db]" />
                         )}
                       </button>
                     );
@@ -531,7 +531,7 @@ export default function HealthcareReactFastApiCaseStudy() {
           <div className="flex flex-wrap items-center justify-center gap-4 mt-8">
             <Link
               href="/#contact"
-              className="px-8 py-3.5 rounded-xl bg-[#0066FF] hover:bg-[#0052cc] text-white font-semibold text-sm shadow-lg shadow-blue-500/30 transition-all"
+              className="px-8 py-3.5 rounded-xl bg-[#0a76db] hover:bg-[#085ab3] text-white font-semibold text-sm shadow-lg shadow-blue-500/30 transition-all"
             >
               Discuss Your Project
             </Link>

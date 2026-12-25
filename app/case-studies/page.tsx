@@ -183,7 +183,7 @@ function UiAngularTeamLeadLogo() {
 function HealthcareReactFastAPILogo() {
   return (
     <div className="flex items-center gap-2.5">
-      <div className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-base shadow-sm bg-[#0066FF] shrink-0">
+      <div className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-base shadow-sm bg-[#0a76db] shrink-0">
         <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="currentColor">
           <path d="M19 10.5V8.8h-4.4V4.4h-5.2v4.4H5v5.2h4.4v4.4h5.2V14h4.4v-3.5z" />
         </svg>
@@ -216,7 +216,7 @@ function FlipletEventAppLogo() {
 function GovernmentDataProcessingLogo() {
   return (
     <div className="flex items-center gap-2.5">
-      <div className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-base shadow-sm bg-[#0066FF] shrink-0">
+      <div className="w-8 h-8 rounded-lg flex items-center justify-center font-bold text-white text-base shadow-sm bg-[#0a76db] shrink-0">
         <svg className="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
           <polyline points="14 2 14 8 20 8" />
@@ -435,7 +435,7 @@ const allCaseStudies: CaseItem[] = [
     tags: ["React", "FastAPI", "Healthcare Systems"],
     statsPreview: "Healthcare Consultation",
     bgColor: "#E0F2FE",
-    textColor: "#0066FF",
+    textColor: "#0a76db",
   },
   {
     id: "fliplet-event-app-script",
@@ -465,7 +465,7 @@ const allCaseStudies: CaseItem[] = [
     tags: ["Data Extraction", "Data Entry", "Spreadsheet Management"],
     statsPreview: "Data Extraction & Entry",
     bgColor: "#E0F2FE",
-    textColor: "#0066FF",
+    textColor: "#0a76db",
   },
   {
     id: "cx-customer-service-architecture-consultant",
@@ -582,11 +582,11 @@ export default function CaseStudiesPage() {
                     href={item.href}
                     className={`inline-flex items-center justify-center w-fit px-5 py-2.5 rounded-[4px] font-medium text-[13px] transition-colors duration-200 ${
                       item.id === "ui-ux-screen-review-consultation"
-                        ? "bg-[#2563EB] text-white hover:bg-[#1D4ED8]"
+                        ? "bg-[#0a76db] text-white hover:bg-[#085ab3]"
                         : item.id === "healthcare-react-fastapi-consultation" ||
                           item.id === "government-data-processing"
-                        ? "bg-[#0066FF] text-white hover:bg-[#0052cc]"
-                        : "bg-[#0a76db] text-white hover:bg-[#0861b5]"
+                        ? "bg-[#0a76db] text-white hover:bg-[#085ab3]"
+                        : "bg-[#0a76db] text-white hover:bg-[#085ab3]"
                     }`}
                   >
                     {item.id === "healthcare-react-fastapi-consultation" ||

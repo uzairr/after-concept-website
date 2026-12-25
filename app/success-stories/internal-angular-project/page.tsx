@@ -562,7 +562,7 @@ export default function InternalAngularProjectCaseStudy() {
                     download="Internal-Angular-Project-Case-Study.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 w-full bg-[#2563EB] text-white text-[13px] font-semibold px-5 py-3 rounded-full hover:bg-[#1D4ED8] transition mt-4"
+                    className="inline-flex items-center justify-center gap-2 w-full bg-[#0a76db] text-white text-[13px] font-semibold px-5 py-3 rounded-full hover:bg-[#085ab3] transition mt-4"
                   >
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>

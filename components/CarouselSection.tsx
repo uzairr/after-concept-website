@@ -105,13 +105,13 @@ export default function CarouselSection() {
   }, [current]);
 
   return (
-    <section className="w-full bg-white pt-6 md:pt-8 pb-8 relative overflow-hidden">
+    <section className="w-full bg-white pt-14 md:pt-20 pb-12 md:pb-16 relative overflow-hidden">
       {/* Inner Container */}
-      <div className="max-w-[1280px] mx-auto px-6 lg:px-10 relative flex flex-col">
+      <div className="ac-container relative flex flex-col">
         {/* Left Arrow */}
         <button
           onClick={prevSlide}
-          className="absolute left-0 md:left-2 lg:-left-2 top-[45%] -translate-y-1/2 w-9 h-9 rounded-full border border-gray-300 bg-white flex items-center justify-center hover:bg-gray-50 z-10 shadow-sm transition-colors cursor-pointer"
+          className="absolute left-1 sm:left-2 lg:left-3 top-[45%] -translate-y-1/2 w-10 h-10 rounded-full border border-slate-200 bg-white flex items-center justify-center hover:border-[#0a76db] hover:text-[#0a76db] z-10 shadow-[0_2px_8px_rgba(15,23,42,0.08)] transition-colors cursor-pointer text-slate-800"
           aria-label="Previous slide"
         >
           <svg
@@ -124,7 +124,7 @@ export default function CarouselSection() {
             strokeWidth="1.5"
             strokeLinecap="round"
             strokeLinejoin="round"
-            className="text-black"
+            className="text-current"
           >
             <polyline points="15 18 9 12 15 6"></polyline>
           </svg>
@@ -133,7 +133,7 @@ export default function CarouselSection() {
         {/* Right Arrow */}
         <button
           onClick={nextSlide}
-          className="absolute right-0 md:right-2 lg:-right-2 top-[45%] -translate-y-1/2 w-9 h-9 rounded-full border border-gray-300 bg-white flex items-center justify-center hover:bg-gray-50 z-10 shadow-sm transition-colors cursor-pointer"
+          className="absolute right-1 sm:right-2 lg:right-3 top-[45%] -translate-y-1/2 w-10 h-10 rounded-full border border-slate-200 bg-white flex items-center justify-center hover:border-[#0a76db] hover:text-[#0a76db] z-10 shadow-[0_2px_8px_rgba(15,23,42,0.08)] transition-colors cursor-pointer text-slate-800"
           aria-label="Next slide"
         >
           <svg
@@ -146,7 +146,7 @@ export default function CarouselSection() {
             strokeWidth="1.5"
             strokeLinecap="round"
             strokeLinejoin="round"
-            className="text-black"
+            className="text-current"
           >
             <polyline points="9 18 15 12 9 6"></polyline>
           </svg>
@@ -165,27 +165,27 @@ export default function CarouselSection() {
           >
             {dummyCards.map((card) => (
               <div key={card.id} className="w-full flex-shrink-0 min-w-full">
-                <div className="grid grid-cols-1 lg:grid-cols-[1.1fr_0.9fr] gap-8 items-start">
+                <div className="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-8 lg:gap-14 items-center px-8 sm:px-12 lg:px-16">
                   {/* Left Content */}
                   <div className="flex flex-col">
-                    <div className="inline-flex items-center px-2.5 py-1 bg-[#FFF1EB] text-[#E86A2C] text-[12px] font-semibold border-l-[3px] border-l-[#FF6B35] mb-3 rounded-r self-start">
+                    <div className="inline-flex items-center px-3 py-1 bg-[#eaf3fd] text-[#0a76db] text-[12px] font-semibold tracking-wide uppercase border-l-[3px] border-l-[#0a76db] mb-4 rounded-r self-start">
                       {card.tag}
                     </div>
 
-                    <h2 className="text-[28px] md:text-[32px] lg:text-[38px] font-bold leading-[1.15] tracking-tight text-[#0B0B0F] md:text-black max-w-[550px]">
+                    <h2 className="ac-h2 text-slate-900 max-w-[560px]">
                       {card.title}
                     </h2>
 
-                    <div className="grid grid-cols-2 gap-8 mt-6 md:mt-8 max-w-[400px]">
+                    <div className="grid grid-cols-2 gap-6 sm:gap-10 mt-8 md:mt-10 max-w-[420px]">
                       {card.stats?.map((stat, sIdx) => (
                         <div
                           key={sIdx}
-                          className="flex flex-col pl-4 border-l border-gray-300"
+                          className="flex flex-col pl-4 border-l-2 border-[#0a76db]/25"
                         >
-                          <span className="text-[26px] md:text-[28px] font-bold text-black leading-none">
+                          <span className="font-display text-[28px] md:text-[32px] font-bold text-slate-900 leading-none tracking-tight">
                             {stat.value}
                           </span>
-                          <span className="text-[13px] md:text-[14px] text-gray-500 font-normal leading-[1.3] mt-1.5">
+                          <span className="text-[13px] md:text-[14px] text-slate-500 font-normal leading-snug mt-2">
                             {stat.label}
                           </span>
                         </div>
@@ -194,11 +194,11 @@ export default function CarouselSection() {
                   </div>
 
                   {/* Right Image Box */}
-                  <div className="relative w-full h-[300px] md:h-[340px] lg:h-[380px] flex items-center justify-center bg-[#F9F6F0] rounded-lg overflow-hidden shadow-sm">
+                  <div className="relative w-full h-[280px] sm:h-[340px] lg:h-[380px] flex items-center justify-center bg-slate-50 rounded-2xl overflow-hidden border border-slate-200/80">
                     <img
                       src={card.image}
                       alt={card.title}
-                      className="w-full h-[300px] md:h-[340px] lg:h-[380px] object-contain p-4 md:p-0"
+                      className="w-full h-[280px] sm:h-[340px] lg:h-[380px] object-contain p-4 md:p-0"
                     />
                   </div>
                 </div>
@@ -208,7 +208,7 @@ export default function CarouselSection() {
         </div>
 
         {/* Bottom 3 Dots */}
-        <div className="flex items-center justify-center gap-[12px] mt-12">
+        <div className="flex items-center justify-center gap-[12px] mt-10">
           {dummyCards.map((_, idx) => {
             const isActive = idx === current;
             return (
@@ -219,8 +219,8 @@ export default function CarouselSection() {
                 aria-label={`Go to slide ${idx + 1}`}
               >
                 {isActive ? (
-                  <div className="w-[22px] h-[22px] rounded-full border-[1.8px] border-[#0A66C2] flex items-center justify-center">
-                    <div className="w-[7px] h-[7px] bg-[#0A66C2] rounded-full" />
+                  <div className="w-[22px] h-[22px] rounded-full border-[1.8px] border-[#0a76db] flex items-center justify-center">
+                    <div className="w-[7px] h-[7px] bg-[#0a76db] rounded-full" />
                   </div>
                 ) : (
                   <div className="w-[9px] h-[9px] rounded-full bg-[#B8D8F8] hover:bg-[#8EC2F5] transition-colors" />
