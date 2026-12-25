@@ -271,7 +271,7 @@ export default function HeroComponent() {
           }}
         ></div>
 
-        <div className="hero-content" style={{ position: "absolute", top: "42%", left: "5%", transform: "translateY(-50%)", zIndex: 2, display: "flex", flexDirection: "column", alignItems: "flex-start", justifyContent: "flex-start", width: "auto", maxWidth: "90%", padding: 0 }}>
+        <div className="hero-content ac-container" style={{ position: "absolute", top: "42%", left: 0, right: 0, transform: "translateY(-50%)", zIndex: 2, display: "flex", flexDirection: "column", alignItems: "flex-start", justifyContent: "flex-start", paddingTop: 0, paddingBottom: 0 }}>
           <div className="badge-wrapper">
             <div className="hero-subtitle-badge">
               Engineering Software Solutions Since 2016
@@ -321,7 +321,7 @@ export default function HeroComponent() {
             <div className="hero-center-point"></div>
           </div>
 
-          <div className="hero-logos-strip w-full px-8 md:px-16 lg:px-[50px]" style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", width: "100%", left: 0, right: "auto", boxSizing: "border-box" }}>
+          <div className="hero-logos-strip ac-container" style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", left: 0, right: "auto", boxSizing: "border-box" }}>
 
             <p className="hero-logos-label">
               Trusted by Market Leaders Serving 500M+ People
@@ -435,24 +435,27 @@ export default function HeroComponent() {
           align-items: center;
           margin-bottom: 0 !important;
           background: rgba(14, 23, 38, 0.65);
-          padding: 8px 20px 8px 16px;
-          border-left: 4px solid #0a76db;
+          padding: 8px 18px 8px 14px;
+          border-left: 3px solid #0a76db;
+          border-radius: 0 6px 6px 0;
           color: #ffffff;
-          font-weight: 700;
-          font-size: 15px;
+          font-weight: 600;
+          font-size: 14px;
           letter-spacing: 0.01em;
           line-height: 1.4;
+          backdrop-filter: blur(6px);
+          -webkit-backdrop-filter: blur(6px);
           box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
         }
 
         h1, .hero-title {
           color: #FFFFFF !important;
           opacity: 1 !important;
-          font-size: 75px !important;
-          font-weight: 800 !important;
-          line-height: 1.05 !important;
-          letter-spacing: -0.5px !important;
-          font-family: var(--font-inter), 'Inter', 'Sora', sans-serif !important;
+          font-size: 72px !important;
+          font-weight: 700 !important;
+          line-height: 1.06 !important;
+          letter-spacing: -0.03em !important;
+          font-family: var(--font-display), var(--font-inter), 'Inter', sans-serif !important;
           text-transform: none !important;
           max-width: 1000px;
           margin: 0 !important;
@@ -467,7 +470,7 @@ export default function HeroComponent() {
         .hero-title .highlight.highlight-software,
         .hero-title .highlight-edge,
         .hero-title .highlight.highlight-edge {
-          font-weight: 800 !important;
+          font-weight: 700 !important;
           -webkit-font-smoothing: antialiased !important;
           -moz-osx-font-smoothing: grayscale !important;
         }
@@ -492,12 +495,12 @@ export default function HeroComponent() {
         @keyframes blink { 50% { opacity: 0; } }
 
         @media (max-width: 1024px) {
-          .hero-title { font-size: 52px !important; letter-spacing: -0.5px !important; line-height: 1.05 !important; }
+          .hero-title { font-size: 52px !important; letter-spacing: -0.025em !important; line-height: 1.08 !important; }
           .heading-container { min-height: 130px; }
         }
         @media (max-width: 768px) {
-          .hero-content { left: 6% !important; top: 40% !important; }
-          .hero-title { font-size: 40px !important; letter-spacing: -0.5px !important; line-height: 1.05 !important; }
+          .hero-content { top: 40% !important; }
+          .hero-title { font-size: 40px !important; letter-spacing: -0.02em !important; line-height: 1.1 !important; }
           .heading-container { min-height: 105px; }
           .badge-wrapper { margin-bottom: 20px !important; }
           .hero-subtitle-badge { font-size: 13px !important; }
@@ -506,7 +509,7 @@ export default function HeroComponent() {
         .hero-dots {
           position: absolute;
           bottom: 40px;
-          left: 60px;
+          left: max(48px, calc((100% - 1376px) / 2 + 48px));
           display: flex;
           align-items: center;
           gap: 12px !important;
@@ -576,6 +579,9 @@ export default function HeroComponent() {
         @media (max-width: 768px) {
           .hero-dots { left: 32px; bottom: 30px; }
         }
+        @media (max-width: 639px) {
+          .hero-dots { left: 20px; }
+        }
 
         /* HERO LOGOS STRIP */
         .hero-logos-strip {
@@ -586,11 +592,11 @@ export default function HeroComponent() {
           padding-top: 0px;
           text-align: left;
           font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
-          font-size: 15.5px !important;
-          font-weight: 600 !important;
-          letter-spacing: 0.3px !important;
+          font-size: 14px !important;
+          font-weight: 500 !important;
+          letter-spacing: 0.01em !important;
           text-transform: none !important;
-          color: rgba(255, 255, 255, 0.9) !important;
+          color: rgba(255, 255, 255, 0.8) !important;
           margin-bottom: 14px !important;
           line-height: 1.4;
         }

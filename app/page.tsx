@@ -85,34 +85,34 @@ export function OriginSection() {
 
   return (
     <section 
-      className="relative w-full overflow-hidden py-20 lg:py-28 bg-[#0a2f7d] bg-cover bg-center text-white" 
+      className="ac-section relative w-full overflow-hidden bg-[#0a2f7d] bg-cover bg-center text-white" 
       style={{ backgroundImage: "url('/images/why-arbisoft-bg.jpg')" }}
     >
       {/* Subtle overlay gradient to ensure high contrast and vivid colors */}
       <div className="absolute inset-0 bg-gradient-to-r from-[#00256e]/40 via-transparent to-[#0a184a]/30 pointer-events-none" />
 
-      <div className="relative z-10 max-w-[1360px] mx-auto px-6 sm:px-10 lg:px-16 w-full">
+      <div className="relative z-10 ac-container">
         {/* Top Content: Title & Description */}
-        <div className="w-full mb-16 lg:mb-20 text-left max-w-4xl">
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-4 text-white tracking-tight">
+        <div className="w-full mb-12 lg:mb-16 text-left max-w-3xl">
+          <h2 className="ac-h2 mb-5 text-white">
             Why AfterConcept
           </h2>
-          <p className="text-base sm:text-lg lg:text-[1.15rem] text-white/90 leading-relaxed">
+          <p className="ac-lead text-white/85 max-w-[680px]">
             At AfterConcept, we envision to create technology that delivers meaningful lasting value. We achieve this by helping organizations build better products through design-led thinking, open-source expertise, and AI-accelerated engineering.
           </p>
         </div>
 
         {/* Bottom Content: 4 Column Horizontal Stats */}
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 xl:gap-12 w-full">
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-10 sm:gap-x-8 lg:gap-10 xl:gap-12 w-full">
           {stats.map((stat, i) => (
-            <div key={i} className="flex flex-col items-start text-left pt-6 border-t border-white/20">
+            <div key={i} className="flex flex-col items-start text-left pt-6 border-t border-white/25">
               {/* Stat Number */}
-              <div className="text-4xl sm:text-5xl lg:text-[4.5rem] font-bold text-white mb-2 lg:mb-3 tracking-tight leading-none">
+              <div className="font-display text-[2.5rem] sm:text-5xl lg:text-[3.75rem] font-bold text-white mb-3 tracking-tight leading-none">
                 <AnimatedCounter value={stat.num} color="#ffffff" />
               </div>
               
               {/* Short Label */}
-              <div className="text-sm sm:text-[15px] lg:text-base text-white/85 leading-snug max-w-[220px]">
+              <div className="text-sm sm:text-[15px] text-white/80 leading-relaxed max-w-[230px]">
                 {stat.label}
               </div>
             </div>

@@ -8,6 +8,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        brand: {
+          DEFAULT: '#0a76db',
+          hover: '#085ab3',
+          soft: '#eaf3fd',
+        },
         indigo: {
           900: '#26215C',
           700: '#3C3489',
@@ -30,6 +35,7 @@ const config: Config = {
       fontFamily: {
         sans: ['var(--font-inter)', 'sans-serif'],
         space: ['var(--font-space-grotesk)', 'sans-serif'],
+        display: ['var(--font-display)', 'var(--font-inter)', 'sans-serif'],
       },
     },
   },

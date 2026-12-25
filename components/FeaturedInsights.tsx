@@ -52,9 +52,9 @@ const insights: InsightCard[] = [
 
 export default function FeaturedInsights() {
   return (
-    <section className="w-full py-10 lg:py-14 bg-white font-sans">
-      <div className="w-full max-w-[1360px] mx-auto px-6 sm:px-8 lg:px-12">
-        <h2 className="text-2xl sm:text-3xl lg:text-[2.25rem] font-bold text-[#0f172a] tracking-tight mb-6 sm:mb-8">
+    <section className="ac-section w-full bg-white font-sans">
+      <div className="ac-container">
+        <h2 className="ac-h2 text-slate-900 mb-10 lg:mb-12">
           Featured Insights
         </h2>
 
@@ -69,12 +69,12 @@ export default function FeaturedInsights() {
               <Link
                 key={card.id}
                 href={card.href}
-                className="group relative flex flex-col h-[400px] sm:h-[415px] lg:h-[425px] bg-white border border-gray-200 overflow-hidden transition-colors duration-500 cursor-pointer block shadow-sm hover:shadow-md"
+                className="group relative flex flex-col h-[420px] sm:h-[430px] lg:h-[440px] bg-white border border-slate-200 rounded-2xl overflow-hidden transition-all duration-500 cursor-pointer block shadow-[0_1px_2px_rgba(15,23,42,0.05)] hover:shadow-[0_16px_32px_-16px_rgba(15,23,42,0.3)]"
                 style={{ "--hover-bg": card.hoverBg } as any}
               >
                 {/* Image top section */}
                 <div
-                  className="w-full h-36 sm:h-40 lg:h-[155px] transition-all duration-500 group-hover:h-0 group-hover:opacity-0 bg-cover bg-center shrink-0 border-b-[3px]"
+                  className="w-full h-40 lg:h-[170px] transition-all duration-500 group-hover:h-0 group-hover:opacity-0 bg-cover bg-center shrink-0 border-b-[3px]"
                   style={{ 
                     backgroundImage: `url(${card.image})`,
                     borderColor: card.hoverBg 
@@ -82,23 +82,23 @@ export default function FeaturedInsights() {
                 ></div>
 
                 {/* Content Section */}
-                <div className="p-5 sm:p-6 flex flex-col flex-1 transition-colors duration-500 group-hover:bg-[var(--hover-bg)]">
+                <div className="p-6 flex flex-col flex-1 transition-colors duration-500 group-hover:bg-[var(--hover-bg)]">
                   {/* Category Tag */}
                   <div className="mb-2.5 sm:mb-3">
                     <span
-                      className={`inline-block text-[11px] font-semibold px-2 py-0.5 transition-colors duration-500 ${tagNormalText} ${tagNormalBg} ${tagBorder} group-hover:bg-white group-hover:border-white`}
+                      className={`inline-block text-[11.5px] font-semibold px-2.5 py-1 rounded-r transition-colors duration-500 ${tagNormalText} ${tagNormalBg} ${tagBorder} group-hover:bg-white group-hover:border-white`}
                     >
                       {card.tagType}
                     </span>
                   </div>
 
                   {/* Title */}
-                  <h3 className="text-base sm:text-lg lg:text-[18px] font-bold mb-2 sm:mb-2.5 leading-snug transition-colors duration-500 text-gray-900 group-hover:text-white line-clamp-2">
+                  <h3 className="text-lg font-bold tracking-tight mb-2.5 leading-snug transition-colors duration-500 text-gray-900 group-hover:text-white line-clamp-2">
                     {card.title}
                   </h3>
 
                   {/* Description */}
-                  <p className="text-xs sm:text-[13px] leading-relaxed transition-colors duration-500 text-gray-500 group-hover:text-white/95 line-clamp-3">
+                  <p className="text-[14px] leading-relaxed transition-colors duration-500 text-slate-600 group-hover:text-white/95 line-clamp-3">
                     {card.description}
                   </p>
 
@@ -127,7 +127,7 @@ export default function FeaturedInsights() {
                     {card.tags.map((tag, idx) => (
                       <span
                         key={idx}
-                        className="text-[10.5px] sm:text-[11px] font-medium px-2 py-0.5 rounded-[2px] transition-colors duration-500 text-gray-500 bg-gray-50 border border-gray-200 group-hover:bg-white group-hover:text-gray-900 group-hover:border-white"
+                        className="text-[11.5px] font-medium px-2.5 py-1 rounded-md transition-colors duration-500 text-slate-600 bg-slate-50 border border-slate-200 group-hover:bg-white group-hover:text-gray-900 group-hover:border-white"
                       >
                         {tag}
                       </span>

@@ -261,7 +261,7 @@ export default function Header() {
             : 'bg-white border-b border-gray-200 shadow-sm'
         }`}
       >
-        <nav className="w-full lg:max-w-none min-[2500px]:max-w-none min-[2500px]:px-[590px] mx-auto px-6 md:px-8 xl:px-[50px] h-20 flex items-center justify-between relative">
+        <nav className="ac-container h-20 flex items-center justify-between relative">
           
           {/* Logo & Brand Name (Left) */}
           <Link href="/" className="flex items-center group lg:-ml-[8px] shrink-0 transition-transform duration-300 ease-in-out hover:scale-[1.02]">
@@ -283,10 +283,10 @@ export default function Header() {
           
           {/* Center Group (Desktop Nav Links) - Exact Arbisoft Replica */}
           <div 
-            className="hidden lg:flex items-center justify-center flex-1 h-full gap-[40px]"
+            className="hidden lg:flex items-center justify-center flex-1 h-full gap-8 xl:gap-10"
             style={{
               fontFamily: "var(--font-inter), 'Inter', sans-serif",
-              fontSize: '16px',
+              fontSize: '15px',
               fontWeight: 500,
               letterSpacing: '0px',
               WebkitFontSmoothing: 'antialiased',
@@ -303,16 +303,14 @@ export default function Header() {
                 <div 
                   className={`relative transition-colors duration-200 group whitespace-nowrap flex items-center gap-[6px] ${
                     activeMenu === item.name 
-                      ? 'text-[#87c5ff]' 
+                      ? 'text-[#0a76db]' 
                       : isHeaderDark
-                        ? 'text-white/80 hover:text-white' 
-                        : isCaseStudyPage
-                        ? 'text-[#1F2937] hover:text-[#0a76db]'
-                        : 'text-stone-600 hover:text-[#0a76db]'
+                        ? 'text-white/85 hover:text-white' 
+                        : 'text-slate-700 hover:text-[#0a76db]'
                   }`}
                   style={{
                     fontFamily: "var(--font-inter), 'Inter', sans-serif",
-                    fontSize: '16px',
+                    fontSize: '15px',
                     fontWeight: 500,
                     letterSpacing: '0px',
                     WebkitFontSmoothing: 'antialiased',
@@ -321,7 +319,7 @@ export default function Header() {
                 >
                   {item.name}
                   <svg 
-                    className={`transition-transform duration-200 flex-shrink-0 ${activeMenu === item.name ? 'rotate-180 text-[#87c5ff]' : ''} ${isHeaderDark ? 'text-white/70 group-hover:text-white' : 'text-stone-500 group-hover:text-[#0a76db]'}`}
+                    className={`transition-transform duration-200 flex-shrink-0 ${activeMenu === item.name ? 'rotate-180 text-[#0a76db]' : isHeaderDark ? 'text-white/70 group-hover:text-white' : 'text-slate-400 group-hover:text-[#0a76db]'}`}
                     width="10" 
                     height="6" 
                     viewBox="0 0 10 6" 
@@ -335,7 +333,7 @@ export default function Header() {
                     <path d="M1 1L5 5L9 1" />
                   </svg>
                   {/* Underline Effect */}
-                  <span className={`absolute left-0 -bottom-1 h-[2px] rounded-full transition-all duration-200 ${activeMenu === item.name ? 'w-full' : 'w-0 group-hover:w-full'} ${isHeaderDark ? 'bg-[#87c5ff]' : 'bg-[#0a76db]'}`}></span>
+                  <span className={`absolute left-0 -bottom-1.5 h-[2px] rounded-full transition-all duration-200 ${activeMenu === item.name ? 'w-full' : 'w-0 group-hover:w-full'} ${isHeaderDark ? 'bg-white' : 'bg-[#0a76db]'}`}></span>
                 </div>
               </div>
             ))}
@@ -346,18 +344,18 @@ export default function Header() {
             {/* CTA Button with Hover Effect - Arbisoft style */}
               <Link 
                 href="/contact" 
-                className="hidden sm:inline-flex items-center justify-center gap-1.5 px-4 md:px-5 py-2 md:py-2.5 text-[14px] font-medium rounded-lg header-contact-btn"
+                className="hidden sm:inline-flex items-center justify-center gap-1.5 px-5 text-[14px] font-semibold rounded-lg header-contact-btn"
                 style={{
                   alignItems: 'center',
                   justifyContent: 'center',
                   gap: '6px',
                   height: '44px',
                   borderRadius: '8px',
-                  backgroundColor: '#0F6CFF',
+                  backgroundColor: isContactHovered ? '#085ab3' : '#0a76db',
                   color: '#FFFFFF',
-                  fontFamily: "'Inter', sans-serif",
+                  fontFamily: "var(--font-inter), 'Inter', sans-serif",
                   fontSize: '14px',
-                  fontWeight: 500,
+                  fontWeight: 600,
                   lineHeight: '1',
                   whiteSpace: 'nowrap',
                   textDecoration: 'none',
@@ -367,9 +365,9 @@ export default function Header() {
                   position: 'relative',
                   zIndex: 3,
                   flexShrink: 0,
-                  transform: isContactHovered ? 'translateY(-3px)' : 'translateY(0)',
-                  boxShadow: isContactHovered ? '0 10px 20px -6px rgba(15, 108, 255, 0.5)' : 'none',
-                  transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+                  transform: isContactHovered ? 'translateY(-1px)' : 'translateY(0)',
+                  boxShadow: isContactHovered ? '0 8px 18px -8px rgba(10, 118, 219, 0.55)' : '0 1px 2px rgba(15, 23, 42, 0.08)',
+                  transition: 'all 0.2s cubic-bezier(0.4, 0, 0.2, 1)',
                 }}
                 onMouseEnter={() => setIsContactHovered(true)}
                 onMouseLeave={() => setIsContactHovered(false)}
@@ -403,7 +401,7 @@ export default function Header() {
 
               {/* Mobile Menu Button */}
               <button 
-                className={`lg:hidden p-2 ${isHeaderDark ? 'text-white' : 'text-[#26215c]'}`}
+                className={`lg:hidden p-2 -mr-2 rounded-md ${isHeaderDark ? 'text-white' : 'text-slate-900'}`}
                 onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 aria-label="Toggle menu"
               >
@@ -420,23 +418,23 @@ export default function Header() {
 
         {/* Mega Menu Dropdown */}
         <div 
-          className={`hidden lg:block absolute left-0 w-full bg-[#e3e8ef] shadow-2xl transition-all duration-300 origin-top overflow-hidden ${activeMenu ? 'opacity-100 scale-y-100 visible' : 'opacity-0 scale-y-95 invisible'}`}
+          className={`hidden lg:block absolute left-0 w-full bg-white border-t border-slate-200 shadow-[0_24px_48px_-12px_rgba(15,23,42,0.18)] transition-all duration-300 origin-top overflow-hidden ${activeMenu ? 'opacity-100 scale-y-100 visible' : 'opacity-0 scale-y-95 invisible'}`}
           style={{ top: '100%', height: 'auto', maxHeight: 'calc(100dvh - 120px)' }}
         >
-          <div className="w-full flex justify-center gap-12 xl:gap-20 lg:max-w-none min-[2500px]:max-w-none min-[2500px]:px-[590px] mx-auto px-6 md:px-8 xl:px-[50px] py-10">
+          <div className="ac-container flex justify-start gap-12 xl:gap-16 py-10">
             {/* Left Column: Categories */}
-            <div className="w-[280px] xl:w-[320px] shrink-0 bg-transparent overflow-y-auto">
+            <div className="w-[280px] xl:w-[320px] shrink-0 bg-transparent overflow-y-auto pr-8 xl:pr-12 border-r border-slate-200">
               <div className="flex flex-col gap-2">
                 {navData.map((category) => (
                   <button
                     key={category.name}
-                    className={`text-left py-2 px-4 rounded-xl transition-all duration-200 group flex items-center justify-between ${activeMenu === category.name ? 'bg-[#bde0fe] text-[#0a76db]' : 'text-gray-900 hover:bg-[#d4dce6]'}`}
+                    className={`text-left py-2.5 px-4 rounded-lg transition-colors duration-200 group flex items-center justify-between ${activeMenu === category.name ? 'bg-[#eaf3fd] text-[#0a76db]' : 'text-slate-900 hover:bg-slate-50'}`}
                     onMouseEnter={() => setActiveMenu(category.name)}
                     onClick={() => { router.push(category.href); setActiveMenu(null); }}
                   >
                     <div>
-                      <div className="font-bold text-[17px]">{category.name}</div>
-                      <div className={`text-[13px] mt-1 ${activeMenu === category.name ? 'text-[#0a76db]/70' : 'text-gray-500'}`}>
+                      <div className="font-semibold text-[15px] leading-snug">{category.name}</div>
+                      <div className={`text-[13px] mt-0.5 leading-snug ${activeMenu === category.name ? 'text-[#0a76db]/80' : 'text-slate-500'}`}>
                         {category.description}
                       </div>
                     </div>
@@ -458,11 +456,11 @@ export default function Header() {
             <div className="bg-transparent overflow-y-auto">
               {activeCategory && activeCategory.customContent ? (
                 <div className="max-w-xl pl-8">
-                  <h2 className="text-3xl font-bold text-gray-900 mb-4">{activeCategory.customContent.title}</h2>
-                  <p className="text-gray-500 mb-6 leading-relaxed text-lg">
+                  <h2 className="text-[1.75rem] leading-tight font-bold tracking-tight text-slate-900 mb-3">{activeCategory.customContent.title}</h2>
+                  <p className="text-slate-600 mb-6 leading-relaxed text-base">
                     {activeCategory.customContent.description}
                   </p>
-                  <Link href={activeCategory.customContent.linkHref} className="inline-flex items-center text-[#0a76db] font-semibold hover:text-[#085ab3] transition-colors" onClick={() => setActiveMenu(null)}>
+                  <Link href={activeCategory.customContent.linkHref} className="inline-flex items-center text-[15px] text-[#0a76db] font-semibold hover:text-[#085ab3] transition-colors" onClick={() => setActiveMenu(null)}>
                     {activeCategory.customContent.linkText}
                     <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -478,19 +476,19 @@ export default function Header() {
                         href={sub.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group flex items-start gap-4 py-2 px-3 rounded-xl transition-all hover:bg-[#d4dce6] border border-transparent w-full"
+                        className="group flex items-start gap-4 py-3 px-3 rounded-lg transition-colors hover:bg-slate-50 w-full"
                         onClick={() => setActiveMenu(null)}
                       >
-                        <div className="shrink-0 mt-0.5 p-3 rounded-xl bg-white shadow-sm text-[#0a76db] transition-colors">
+                        <div className="shrink-0 p-2.5 rounded-lg bg-[#eaf3fd] text-[#0a76db] transition-colors group-hover:bg-[#0a76db]">
                           {sub.icon}
                         </div>
                         <div className="flex-1 mt-1">
-                          <div className="font-bold text-[17px] text-gray-900 transition-colors flex items-center justify-between">
+                          <div className="font-semibold text-[15px] leading-snug text-slate-900 transition-colors group-hover:text-[#0a76db] flex items-center justify-between">
                             <div className="flex items-center gap-2">
                               {sub.title}
                             </div>
                           </div>
-                          <div className="text-gray-500 text-[14px] mt-1">
+                          <div className="text-slate-500 text-[13.5px] leading-relaxed mt-1">
                             {sub.description}
                           </div>
                         </div>
@@ -506,19 +504,19 @@ export default function Header() {
                           href={sub.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="group flex items-start gap-4 py-2 px-3 rounded-xl transition-all hover:bg-[#d4dce6] border border-transparent w-full"
+                          className="group flex items-start gap-4 py-3 px-3 rounded-lg transition-colors hover:bg-slate-50 w-full"
                           onClick={() => setActiveMenu(null)}
                         >
-                          <div className="shrink-0 mt-0.5 p-3 rounded-xl bg-white shadow-sm text-[#0a76db] transition-colors">
+                          <div className="shrink-0 p-2.5 rounded-lg bg-[#eaf3fd] text-[#0a76db] transition-colors group-hover:bg-[#0a76db]">
                             {sub.icon}
                           </div>
                           <div className="flex-1 mt-1">
-                            <div className="font-bold text-[17px] text-gray-900 transition-colors flex items-center justify-between">
+                            <div className="font-semibold text-[15px] leading-snug text-slate-900 transition-colors group-hover:text-[#0a76db] flex items-center justify-between">
                               <div className="flex items-center gap-2">
                                 {sub.title}
                               </div>
                             </div>
-                            <div className="text-gray-500 text-[14px] mt-1">
+                            <div className="text-slate-500 text-[13.5px] leading-relaxed mt-1">
                               {sub.description}
                             </div>
                           </div>
@@ -532,19 +530,19 @@ export default function Header() {
                           href={sub.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="group flex items-start gap-4 py-2 px-3 rounded-xl transition-all hover:bg-[#d4dce6] border border-transparent w-full"
+                          className="group flex items-start gap-4 py-3 px-3 rounded-lg transition-colors hover:bg-slate-50 w-full"
                           onClick={() => setActiveMenu(null)}
                         >
-                          <div className="shrink-0 mt-0.5 p-3 rounded-xl bg-white shadow-sm text-[#0a76db] transition-colors">
+                          <div className="shrink-0 p-2.5 rounded-lg bg-[#eaf3fd] text-[#0a76db] transition-colors group-hover:bg-[#0a76db]">
                             {sub.icon}
                           </div>
                           <div className="flex-1 mt-1">
-                            <div className="font-bold text-[17px] text-gray-900 transition-colors flex items-center justify-between">
+                            <div className="font-semibold text-[15px] leading-snug text-slate-900 transition-colors group-hover:text-[#0a76db] flex items-center justify-between">
                               <div className="flex items-center gap-2">
                                 {sub.title}
                               </div>
                             </div>
-                            <div className="text-gray-500 text-[14px] mt-1">
+                            <div className="text-slate-500 text-[13.5px] leading-relaxed mt-1">
                               {sub.description}
                             </div>
                           </div>
@@ -560,12 +558,12 @@ export default function Header() {
 
         {/* Mobile Menu Dropdown */}
         {isMobileMenuOpen && (
-          <div className="lg:hidden bg-white border-b border-gray-200 px-4 pt-2 pb-6 absolute top-full left-0 w-full shadow-lg max-h-[80vh] overflow-y-auto">
+          <div className="lg:hidden bg-white border-b border-slate-200 px-5 sm:px-8 pt-2 pb-6 absolute top-full left-0 w-full shadow-lg max-h-[80vh] overflow-y-auto">
             {navData.map((item) => (
-              <div key={item.name} className="border-b border-gray-100 last:border-0">
+              <div key={item.name} className="border-b border-slate-100 last:border-0">
                 <Link
                   href={item.href}
-                  className="block text-gray-900 py-4 text-lg font-medium"
+                  className="block text-slate-900 py-3.5 text-base font-semibold"
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {item.name}
@@ -574,7 +572,7 @@ export default function Header() {
                   {item.customContent ? (
                     <Link
                       href={item.customContent.linkHref}
-                      className="text-gray-600 hover:text-[#0a76db] text-sm flex items-center gap-2"
+                      className="text-slate-600 hover:text-[#0a76db] text-[14px] py-0.5 flex items-center gap-2"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       <span className="w-1.5 h-1.5 rounded-full bg-[#0a76db]"></span>
@@ -586,7 +584,7 @@ export default function Header() {
                       href={sub.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-gray-600 hover:text-[#0a76db] text-sm flex items-center gap-2"
+                      className="text-slate-600 hover:text-[#0a76db] text-[14px] py-0.5 flex items-center gap-2"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       <span className="w-1.5 h-1.5 rounded-full bg-[#0a76db]"></span>
@@ -603,7 +601,7 @@ export default function Header() {
             ))}
             <Link
               href="/contact"
-              className="block mt-6 text-center text-white bg-[#0a76db] hover:bg-[#085ab3] rounded-lg py-3 font-medium transition-colors"
+              className="block mt-6 text-center text-white bg-[#0a76db] hover:bg-[#085ab3] rounded-lg py-3 text-[15px] font-semibold transition-colors"
               onClick={() => setIsMobileMenuOpen(false)}
             >
               Contact Us

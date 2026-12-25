@@ -535,7 +535,7 @@ export default function UiUxScreenReviewCaseStudy() {
                     download="UI-UX-Screen-Review-Case-Study.pdf"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center justify-center gap-2 w-full bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-6 py-3 rounded-full text-sm font-medium mt-4 transition-colors"
+                    className="inline-flex items-center justify-center gap-2 w-full bg-[#0a76db] hover:bg-[#085ab3] text-white px-6 py-3 rounded-full text-sm font-medium mt-4 transition-colors"
                   >
                     <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5h6M9 5a2 2 0 00-2 2v0a2 2 0 002 2h6a2 2 0 002-2v0a2 2 0 00-2-2z" />
@@ -571,7 +571,7 @@ export default function UiUxScreenReviewCaseStudy() {
           <div className="flex flex-wrap items-center justify-center gap-4 mt-8">
             <Link
               href="/#contact"
-              className="px-8 py-3.5 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-semibold text-sm shadow-lg shadow-blue-500/30 transition-all"
+              className="px-8 py-3.5 rounded-xl bg-[#0a76db] hover:bg-[#085ab3] text-white font-semibold text-sm shadow-lg shadow-blue-500/30 transition-all"
             >
               Discuss Your Project
             </Link>
@@ -588,7 +588,7 @@ export default function UiUxScreenReviewCaseStudy() {
               download="UI-UX-Screen-Review-Case-Study.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-[#2563EB] hover:bg-[#1D4ED8] text-white px-6 py-3 rounded-full text-sm font-medium transition-colors"
+              className="inline-flex items-center gap-2 bg-[#0a76db] hover:bg-[#085ab3] text-white px-6 py-3 rounded-full text-sm font-medium transition-colors"
             >
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5h6M9 5a2 2 0 00-2 2v0a2 2 0 002 2h6a2 2 0 002-2v0a2 2 0 00-2-2z" />
